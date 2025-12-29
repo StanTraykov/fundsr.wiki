@@ -1,7 +1,7 @@
 ## iShares & SPDR
 Find the download URL for the fund NAV history on the fund provider home page and add it to fundsr via `add_fund_urls()`. Make sure you are downloading the English version for iShares, as month abbreviations in the Excel file differ across languages.
 
-## Amundi, Invesco, Vanguard.
+## Amundi, Invesco, Vanguard
 
 Download from fund pages.
 
