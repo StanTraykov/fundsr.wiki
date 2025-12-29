@@ -80,3 +80,10 @@ From [this list](https://ec.europa.eu/eurostat/databrowser/explore/all/popul?sor
 > Assumptions for mortality rates by age, sex and type of projection (proj_23naasmr)
 
 Place the compressed file (`estat_proj_23naasmr.tsv.gz`) in the `data/life` folder (assumed by [`examples/es_aasmr.R`](https://github.com/StanTraykov/fundsr/blob/main/inst/scripts/examples/es_aasmr.R)).
+
+## Dir contents
+
+```
+[data/life] $ ls
+estat_proj_23naasmr.tsv.gz  fltper_1x1.txt  mltper_1x1.txt
+```
