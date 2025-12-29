@@ -1,5 +1,6 @@
 Get Xetra Liquidity Measure (XLM) Excel files from [this page on DB](https://www.cashmarket.deutsche-boerse.com/cash-en/Data-Tech/statistics/etf-etp-statistics).
 
+## Sample dir contents
 ```
 [data/xlm] $ ls
 20230428-ETF-ETP-Statistic.xlsx  20240331-ETF-ETP-Statistic.xlsx  20250228-ETF-ETP-Statistic.xlsx
