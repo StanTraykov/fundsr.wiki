@@ -1,5 +1,5 @@
 ## Getting data
-[[Indices]]
-[[Funds]]
-[[Life stats]]
+[[Indices]] |
+[[Funds]] |
+[[Life stats]] 
 
