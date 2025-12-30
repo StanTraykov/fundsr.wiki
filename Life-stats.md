@@ -77,7 +77,7 @@ NZL_NP -- NZ national pop (total)
 ## EUROPOP23
 From [this list](https://ec.europa.eu/eurostat/databrowser/explore/all/popul?sort=category&lang=en&subtheme=proj.proj_23n&display=list), download:
 
-> Assumptions for mortality rates by age, sex and type of projection (proj_23naasmr)
+> Assumptions for mortality rates by age, sex and type of projection ([proj_23naasmr](https://ec.europa.eu/eurostat/api/dissemination/sdmx/2.1/data/proj_23naasmr?format=TSV&compressed=true))
 
 Place the compressed file (`estat_proj_23naasmr.tsv.gz`) in the `data/life` folder (assumed by [`examples/es_aasmr.R`](https://github.com/StanTraykov/fundsr/blob/main/inst/scripts/examples/es_aasmr.R)).
 
