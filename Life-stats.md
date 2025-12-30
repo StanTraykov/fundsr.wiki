@@ -87,3 +87,9 @@ Place the compressed file (`estat_proj_23naasmr.tsv.gz`) in the `data/life` fold
 [data/life] $ ls
 estat_proj_23naasmr.tsv.gz  fltper_1x1.txt  mltper_1x1.txt
 ```
+
+Gzipping the txt files from HMD is also supported:
+```
+[data/life] $ ls
+estat_proj_23naasmr.tsv.gz  fltper_1x1.txt.gz  mltper_1x1.txt.gz
+```
