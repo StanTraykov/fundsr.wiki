@@ -3,9 +3,9 @@ Find the download URL for the fund NAV history on the fund provider home page an
 
 ## Amundi, Invesco, Vanguard
 
-Download from fund pages.
+Download Excel files from fund provider pages.
 
-Amundi's fund pages feature two NAV download buttons: one at the top near 'latest NAV' and one toward the end in the 'NAV HISTORY' section (small XLS icon). Use the second, if you like a consistent filename (containing the fund launch date). For Vanguard, the download button is called something like "Download 1659 prices" (with the number reflecting the available daily NAVs). 
+Amundi's fund pages feature two NAV download buttons: one at the top near 'latest NAV' and one toward the end in the 'NAV HISTORY' section (small XLS icon). Use the second, if you like a consistent filename containing the fund launch date (the other contains the date of the last NAV). For Vanguard, the download button is called "Download XXXX prices" (with the number of available daily NAVs). 
 
 ## Xtrackers, HSBC, UBS
 Make sure to select the appropriate date range before downloading. UBS has multiple versions of the fund sites, some of which do not support the required daily precision when downloading longer timeframes. To land on the right page, try reaching the fund through here: https://www.ubs.com/nl/en/assetmanagement/funds/etf.html.
