@@ -7,7 +7,6 @@ add_fund_urls(c(
     WPEA = "https://www.ishares.com/ch/professionals/en/products/335178/fund/1535604580403.ajax?fileType=xls&fileName=iShares-MSCI-World-Swap-PEA-UCITS-ETF-EUR-Acc_fund&dataType=fund",
     IWDS = "https://www.ishares.com/uk/individual/en/products/335184/fund/1535604580409.ajax?fileType=xls&fileName=iShares-MSCI-World-Swap-UCITS-ETF-USD-Acc_fund&dataType=fund"
 ))
-
 ```
 
 ## Manual download
