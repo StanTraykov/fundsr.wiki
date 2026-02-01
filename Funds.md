@@ -9,3 +9,8 @@ Amundi's fund pages feature two NAV download buttons: one at the top near 'lates
 
 ## Xtrackers, HSBC, UBS
 Make sure to select the appropriate date range before downloading. UBS has multiple versions of the fund sites, some of which do not support the required daily precision when downloading longer timeframes. To land on the right page, try reaching the fund through here: https://www.ubs.com/nl/en/assetmanagement/funds/etf.html.
+
+## Fund URLs
+These pages contain links to pages where you can download ETF NAV histories manually, as well as NAV history URLs for iShares/SPDR ETFs that can be downloaded by fundsr on request.
+
+[Global (DM+EM)] | [DM] | [EM] | [DM ex USA] | [USA]
