@@ -1,6 +1,6 @@
 ## Getting data
-[[Indices]] |
-[[Funds]] |
-[[XLM]] |
-[[Life stats]] 
+* [[Funds]]
+* [[Indices]]
+* [[XLM]]
+* [[Survival stats]] 
 
