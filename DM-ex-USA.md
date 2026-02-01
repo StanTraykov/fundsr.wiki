@@ -10,3 +10,4 @@ add_fund_urls(c(
 
 * [EXUS](https://etf.dws.com/en-lu/IE0006WW1TQ4-msci-world-ex-usa-ucits-etf-1c/)
 * [WEXE](https://www.amundietf.nl/en/professional/products/equity/amundi-msci-world-ex-usa-ucits-etf-acc/ie00085pws28)
+* [CHSI](https://www.ubs.com/ch/de/assetmanagement/funds/asset-class/lu2807512947-ubs-msci-world-ex-usa-ucits-etf-usd-acc-pd001.html#Wertentwicklung%20und%20Preise)
