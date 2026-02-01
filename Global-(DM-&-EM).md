@@ -1,4 +1,5 @@
 ## Downloadable by fundsr
+
 ```
 add_fund_urls(c(
     IUSQ = "https://www.ishares.com/uk/individual/en/products/251850/ishares-msci-acwi-ucits-etf/1535604580409.ajax?fileType=xls&fileName=iShares-MSCI-ACWI-UCITS-ETF-USD-Acc_fund&dataType=fund",
@@ -6,6 +7,7 @@ add_fund_urls(c(
     SPYI = "https://www.ssga.com/uk/en_gb/institutional/library-content/products/fund-data/etfs/emea/navhist-emea-en-spyi-gy.xlsx"
 ))
 ```
+
 ## Manual download
 
 ### Phys
