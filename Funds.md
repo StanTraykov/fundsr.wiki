@@ -1,7 +1,11 @@
 ## Fund URLs
 These pages contain links to pages where you can download ETF NAV histories manually, as well as NAV history URLs for iShares/SPDR ETFs that can be downloaded by fundsr on request.
 
-[[Global (DM & EM)]] | [[DM]] | [[EM]] | [[DM ex USA]] | [[USA]]
+* [[Global (DM & EM)]]
+* [[DM]]
+* [[EM]]
+* [[DM ex USA]]
+* [[USA]]
 
 ## General
 
