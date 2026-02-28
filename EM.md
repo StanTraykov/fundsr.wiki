@@ -22,3 +22,4 @@ add_fund_urls(c(
 * [XMEM](https://etf.dws.com/en-lu/LU0292107645-msci-emerging-markets-swap-ucits-etf-1c/)
 * [EMMUSC](https://www.ubs.com/nl/en/assetmanagement/funds/etf/lu0950674175-ubs-core-msci-em-ucits-etf-pd001.html)
 * [EMGEAS](https://www.ubs.com/nl/en/assetmanagement/funds/etf/ie00b3z3fs74-ubs-msci-em-sf-ucits-etf-pd001.html)
+* [H4Z3](https://www.assetmanagement.hsbc.nl/en/professional-clients/funds/ie000kcs7j59?t=2)
