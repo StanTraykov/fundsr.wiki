@@ -16,6 +16,7 @@ add_fund_urls(c(
 * [AEME](https://www.amundi.lu/professional/product/view/LU1437017350)
 * [AEEM](https://www.amundi.lu/professional/product/view/LU1681045370)
 * [LEM](https://www.amundietf.lu/en/individual/products/equity/amundi-msci-emerging-markets-swap-ii-ucits-etf-eur-acc/fr0010429068)
+* [LEML](https://www.amundietf.lu/en/individual/products/equity/amundi-msci-emerging-markets-swap-ii-ucits-etf-usd-acc/fr0010435297)
 * [PRAM](https://www.amundietf.se/en/professional/products/equity/amundi-prime-emerging-markets-ucits-etf-dr-c/lu2300295123)
 * [XMME](https://etf.dws.com/en-lu/IE00BTJRMP35-msci-emerging-markets-ucits-etf-1c/)
 * [XMEM](https://etf.dws.com/en-lu/LU0292107645-msci-emerging-markets-swap-ucits-etf-1c/)
