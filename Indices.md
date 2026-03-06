@@ -11,3 +11,6 @@ add_data_loader(function() {
 
 ## MSCI
 Download [MSCI end-of-day data](https://www-cdn.msci.com/web/msci/index-tools/end-of-day-index-data-search) for your personal use. Use net and/or gross variants and a currency that matches your fund's (usually USD, EUR, sometimes GBP or JPY for UCITS ETFs).
+
+## S&P Dow Jones
+Use export button on charts to download 10yr history.
