@@ -21,3 +21,4 @@ add_fund_urls(c(
 * [SC0J](https://www.invesco.com/uk/en/financial-products/etfs/invesco-msci-world-ucits-etf-acc.html)
 * [XDWD](https://etf.dws.com/en-lu/IE00BJ0KDQ92-msci-world-ucits-etf-1c/)
 * [UETW](https://www.ubs.com/nl/en/assetmanagement/funds/etf/ie00bd4txv59-ubs-core-msci-world-ucits-etf-pd001.html#Performance%20and%20prices)
+* [H4ZY](https://www.assetmanagement.hsbc.co.uk/en/individual-investor/funds/ie000uqnd7h4)
